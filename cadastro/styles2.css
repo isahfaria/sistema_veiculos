@@ -1,0 +1,52 @@
+:root{
+  --max-width:720px;
+  --gap:12px;
+  --radius:8px;
+  font-family: "Cal Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #111;
+  background: #e0e0e0;
+}
+*{box-sizing:border-box}
+body{margin:0;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:28px;
+  background-color: var(--root-bg, transparent);
+  background-image: url('7.png');
+  background-repeat: no-repeat;
+  background-position: 18px 18px;
+  background-size: 200px auto;
+}
+.container{width:100%;max-width:var(--max-width);border:1px solid #ececec;padding:28px;border-radius:12px;box-shadow:0 6px 20px rgba(16,24,40,0.06); background: #ffffff;
+  position: relative;
+}
+.view-btn{
+  position: absolute;
+  left: 18px;
+  bottom: 18px;
+  background: #3b3b3b;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius:8px;
+  text-decoration:none;
+  font-size:14px;
+  border: 0;
+  display:inline-block;
+}
+h1{margin:0 0 18px 0;font-size:20px}
+form{display:grid;grid-template-columns:1fr;gap:var(--gap)}
+label{display:block;font-size:13px}
+input[type="text"], input[type="number"], select, input[type="color"]{width:100%;padding:10px 12px;border:1px solid #ddd;border-radius:8px;font-size:14px}
+.color-row{display:flex;gap:8px;align-items:center}
+.color-row input[type="color"]{width:44px;height:44px;padding:4px;border-radius:8px;border:1px solid #ddd}
+.hint{display:block;font-size:12px;color:#666;margin-top:6px}
+.actions{display:flex;gap:10px;margin-top:8px}
+button{padding:10px 14px;border-radius:8px;border:0;background:#111;color:#fff;cursor:pointer}
+button.secondary{background:#f3f3f3;color:#111;border:1px solid #e6e6e6}
+small.error{color:#b00020;font-size:12px}
+@media (min-width:700px){
+  form{grid-template-columns:1fr 1fr;gap:14px}
+  label{grid-column:span 2}
+  label:nth-of-type(1), label:nth-of-type(6) {grid-column: auto}
+  /* Marca and Ano side-by-side on larger screens */
+  label:nth-of-type(1){grid-column:1}
+  label:nth-of-type(6){grid-column:2}
+  .actions{grid-column:1 / -1;justify-content:flex-end}
+}

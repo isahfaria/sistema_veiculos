@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cadastro de Veículos</title>
+  <link rel="stylesheet" href="styles2.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cal+Sans:opsz,wght@8..144,400;8..144,600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="container">
+    <h1>Cadastro de Veículo</h1>
+    <form id="vehicleForm" action="process2.php" method="post" novalidate>
+      <label>
+        Marca
+        <select name="marca" required>
+          <option value="">Selecione...</option>
+          <option>Chevrolet</option>
+          <option>Ford</option>
+          <option>Fiat</option>
+          <option>Volkswagen</option>
+          <option>Toyota</option>
+        </select>
+      </label>
+
+      <label>
+        Modelo
+        <input type="text" name="modelo" required maxlength="80" />
+      </label>
+
+      <label>
+        Cor
+        <div class="color-row">
+          <input type="color" id="corColor" name="corColor" title="Escolher cor" />
+          <input type="text" id="corText" name="cor" placeholder="Nome ou HEX (#rrggbb)" required />
+        </div>
+      </label>
+
+      <label>
+        Nome do Proprietário
+        <input type="text" name="proprietario" required maxlength="100" />
+      </label>
+
+      <label>
+        Placa
+        <input type="text" id="placa" name="placa" inputmode="latin" placeholder="ABC-1D23" required maxlength="8" pattern="[A-Z]{3}-\d[A-Z]\d{2}" title="Formato: AAA-0A00 (ex: ABC-1D23)" />
+        <small class="hint">Formato: AAA-0A00 (ex: ABC-1D23)</small>
+      </label>
+
+      <label>
+        Ano de Fabricação
+        <input type="number" name="ano" id="ano" min="1980" max="2025" required />
+      </label>
+
+      <div class="actions">
+        <button type="submit">Cadastrar</button>
+        <button type="reset" class="secondary">Limpar</button>
+      </div>
+    </form>
+
+    <a href="../lista/vehicles_list.php" class="view-btn">Ver Veículos Cadastrados</a>
+  </main>
+
+  <script src="script2.js"></script>
+</body>
+</html>

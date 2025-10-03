@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Login - Loja de Carros</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <main class="container">
+        <img src="7.png" alt="logo" class="logo-bg" />
+        <section class="card">
+            <h1 class="title">Entrar</h1>
+            <form class="form" method="POST" action="login.php" autocomplete="off" novalidate>
+                <div class="field">
+                    <label for="username">Usuário</label>
+                    <input id="username" name="username" type="text" required />
+                </div>
+                <div class="field">
+                    <label for="password">Senha</label>
+                    <input id="password" name="password" type="password" required />
+                </div>
+                <button class="btn" type="submit">Entrar</button>
+            </form>
+            <div style="text-align: center; margin-top: 15px; font-size: 0.9em; color: #666;">
+            </div>
+        </section>
+    </main>
+</body>
+</html>
