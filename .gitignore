@@ -1,0 +1,26 @@
+# BANCO DE DADOS - NÃO ENVIAR SENHAS!
+db.php
+
+# ARQUIVOS DE CONFIGURAÇÃO SENSÍVEIS
+*.env
+config.php
+configuration.php
+
+# LOGS E ARQUIVOS TEMPORÁRIOS
+*.log
+*.tmp
+*.temp
+
+# ARQUIVOS DO SISTEMA
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# PASTAS
+node_modules/
+vendor/
+__pycache__/
+
+# BACKUPS
+*.bak
+*.backup
